@@ -24,3 +24,8 @@ Sample test and solutions to Lab Test 2
 
 https://github.com/dr-matt-smith/2026-oo-design-patterns-lab-test-2-sample
 
+## Sample assessments - Lab Test 3  (see README for links to video screencasts)
+
+Sample tests and solutions to Lab Test 3
+
+https://github.com/dr-matt-smith/2026-design-patterns-sample-lab-test-3
