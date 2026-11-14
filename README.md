@@ -14,6 +14,11 @@ home
 
 Public notes to support learning of TU Dublin module **COMP H3027: Design Patterns**
 
+## Week 9 - lecture notes / example codes: The State Pattern
+
+https://github.com/dr-matt-smith/2026-design-patterns-lecture09-state-pattern
+
+
 ## Recommended Book
 "Head First Design Patterns" by Eric Freeman & Elizabeth Robson
 
