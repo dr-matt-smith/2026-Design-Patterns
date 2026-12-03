@@ -29,3 +29,9 @@ https://github.com/dr-matt-smith/2026-oo-design-patterns-lab-test-2-sample
 Sample tests and solutions to Lab Test 3
 
 https://github.com/dr-matt-smith/2026-design-patterns-sample-lab-test-3
+
+## Project - Artificial Life starter project
+
+- https://github.com/dr-matt-smith/artificial_life_OO_TS
+
+  
